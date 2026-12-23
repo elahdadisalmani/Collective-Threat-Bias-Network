@@ -1,0 +1,6 @@
+eta,agent-based,"mean field, adaptive links","mean field, static links"
+0.02,none,single point near 0.84,none
+0.03,0.65-0.80,0.60-0.75,0.73-0.76
+0.04,0.40-0.75,0.37-0.69,0.56-0.70
+0.05,0.25-0.70,0.18-0.65,0.40-0.66
+0.06,0.20-0.65,0.09-0.61,0.32-0.62
