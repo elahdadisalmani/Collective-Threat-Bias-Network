@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article."
+title: "NATN: Neuro-inspired Adaptive Threat Network (simulation code)"
+type: software
+authors:
+  - family-names: "Elahdadi Salmani"
+    given-names: "Mahmoud"
+    orcid: "https://orcid.org/0000-0001-5237-3958"
+    affiliation: "School of Biology, Damghan University"
+  - family-names: "Nahtani"
+    given-names: "Mojde"
+    affiliation: "School of Biology, Damghan University; Department of Electrical and Computer Engineering, Semnan University"
+preferred-citation:
+  type: article
+  title: "A Neuro-Inspired Adaptive Network Model of Collective Threat Bias: Sensitization, Bistability, and Hysteresis in a Minimal Agent-Based Framework"
+  authors:
+    - family-names: "Elahdadi Salmani"
+      given-names: "Mahmoud"
+    - family-names: "Nahtani"
+      given-names: "Mojde"
+  status: "preprint"
